@@ -1,22 +1,29 @@
 # Prerequisites
 
-This page only covers setup for contribution or development of this project for devices running Debian or any of its children. With a little problem solving you can probably have it running on other distros of Linux as well. If you are on Windows or Mac, find a way to do it yourself (and contribute to this wiki with instructions on how to do it if you please) or kindly fuck off.
+The setup instructions are pretty straight-forward for Microsoft Windows users & Linux users. Mac setup may be different.
 
-This is a Laravel project so it requires PHP packages, MySQL, and  Composer.
+**REQUIRED: PHP, MYSQL, COMPOSER**
 
-Other prerequisites, the simple ones, such as a keyboard and mouse, a functioning brain and a little cocaine to get you going. If you have all of these, it's time to get into the instructions.
+Other prerequisites, the simple ones, such as a keyboard and mouse, a functioning brain, etc.
 
 # 1. Cloning the Repository
-CD into a directory of your choosing for all of your GitHub forks that have 1 commit in them and then they are abandoned and then execute the following command:
-`git clone https://github.com/eIfo1/LRC-Revamp.git`
+To clone the repository, run the following comand.
 
-Now, CD into `LRC-Revamp`. Congrats, you have finished step one.
+`git clone https://github.com/MW-was-taken/LRC-Revamp.git`
+
+Once you are finished, CD into the directory: `cd LRC-Revamp`
+
+**OPTIONAL**: If you already have created a folder for the project, run the following command instead of the one above:
+
+`git clone https://github.com/MW-was-taken/LRC-Revamp.git .`
 
 # 2. Generating Composer autoload files
 This command is simple.
+
 ```
 composer install
 ```
+
 That's it, that's the entire step.
 
 # 3. Creating and configuring your .env file
@@ -35,5 +42,3 @@ php artisan migrate
 ```
 
 The application key has been set and if the migrate command returned no errors, you have successfully set up the database.
-
-im too lazy to finish the rest of this tutorial be back soon bbs
